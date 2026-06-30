@@ -1,0 +1,12 @@
+﻿# Azure
+.azure/
+*.azureauth
+*.parameters.local.json
+appsettings.local.json
+
+# VS Code
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store
